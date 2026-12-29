@@ -9,7 +9,7 @@ Je crée des projets web autour de ce que j'aime : le jeu vidéo, les jeux de so
 
 ## Me retrouver
 
-- Mastodon : [Mastodon/Fediverse](@worldwillweb)
+- Mastodon : [Mastodon/Fediverse]([@worldwillweb](https://mastodon.social/@worldwillweb))
 - Twitch : [WorldWillWeb](https://www.twitch.tv/worldwillweb)
 - Instagram : [world.will.web](https://www.instagram.com/world.will.web/)
 
