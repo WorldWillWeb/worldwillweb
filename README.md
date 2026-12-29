@@ -1,25 +1,18 @@
-# Hi there 👋
+# Salut, moi c'est WorldWillWeb 👋
 
-WIP
-(En français plus bas)
+Je crée des projets web autour de ce que j'aime : le jeu vidéo, les jeux de société, la culture pop et les moments entre proches.
 
-- 🔭 I’m currently working on different project. I will provide a list soon. Most of my project are opensource.
-- 📫 Find me :
-  - [Mastodon/Fediverse](@worldwillweb)
-- I love :
-  - Retrogaming
-  - Gameboard
-  - Trip around the world
+## Mes projets
 
-_____
+- 🎁 **KDO** : des listes de souhaits à partager entre proches, sans jamais gâcher la surprise. Logiciel libre, bientôt public.
+- 🕹️ **LM** : l'histoire du jeu vidéo, racontée depuis ton année de naissance. En cours de création.
 
-# Salutation 👋
+## Me retrouver
 
-- 🔭 Je travaille sur différent projet. Je fournirai une liste prochainement. La plupart de ces projets sont opensource.
-- 📫 Trouvez moi sur :
-  - [Mastodon/Fediverse](@worldwillweb)
+- Mastodon : [Mastodon/Fediverse](@worldwillweb)
+- Twitch : [WorldWillWeb](https://www.twitch.tv/worldwillweb)
+- Instagram : [world.will.web](https://www.instagram.com/world.will.web/)
 
-- J'aime :
-  - Le retrogaming
-  - Jeux de plateaux
-  - Voyager autour du monde
+---
+
+**In English.** I build web projects around the things I love: video games, board games and pop culture. KDO is a wishlist app for families and friends, free software, public soon. LM tells the history of video games from the year you were born, and is still in the making.
